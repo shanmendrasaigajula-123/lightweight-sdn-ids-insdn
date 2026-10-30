@@ -1,0 +1,19 @@
+# data (not redistributed: download InSDN from its creators, see README)
+*.csv
+!results/tables/*.csv
+data/
+data_synthetic/
+
+# raw output folders of a run (copy only the small tables and figures you want into results/)
+results_final_*/
+results_final.zip
+*.pt
+*.pkl
+*.npz
+
+# python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store
