@@ -1,6 +1,6 @@
 # Lightweight SDN Intrusion Detection on InSDN
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<your-username>/<repo-name>/blob/main/notebooks/insdn_final_pipeline.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shanmendrasaigajula-123/lightweight-sdn-ids-insdn/blob/main/notebooks/insdn_final_pipeline.ipynb)
 
 Code for the paper **"A Lightweight Deep Learning Pipeline for Intrusion Detection using SMOTE (Moderate) and Depthwise-Separable 1D-CNN"** (Gajula and Rao, KL Deemed to be University).
 
