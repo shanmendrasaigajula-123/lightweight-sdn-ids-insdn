@@ -2,7 +2,7 @@
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shanmendrasaigajula-123/lightweight-sdn-ids-insdn/blob/main/notebooks/insdn_final_pipeline.ipynb)
 
-Code for the paper **"A Lightweight Deep Learning Pipeline for Intrusion Detection using SMOTE (Moderate) and Depthwise-Separable 1D-CNN"** (Gajula and Rao, KL Deemed to be University).
+Code for the paper **"A Lightweight Deep Learning Pipeline for Intrusion Detection using SMOTE (Moderate) and Depthwise-Separable 1D-CNN"** (Gajula and Rao, Koneru Lakshmaiah Education Foundation).
 
 The pipeline modifies the design of Rao and Emerson (2024), which chains DAGAN, Xception and an improved ShuffleNetV2 with ECA. This repository replaces the two heavy parts and keeps the classifier:
 
@@ -108,4 +108,4 @@ MIT, see `LICENSE`. The InSDN dataset has its own terms; check them before redis
 
 ## Contact
 
-Shanmendra Sai Gajula, KL Deemed to be University, shanmendrasaigajula@gmail.com
+Shanmendra Sai Gajula, Koneru Lakshmaiah Education Foundation (KL), shanmendrasaigajula@gmail.com
